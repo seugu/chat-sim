@@ -10,10 +10,10 @@ members = [
 license = "MIT OR Apache-2.0"
 
 [workspace.dependencies]
-# logos-chat a74ad35 with the SDS delivery fix (seugu/logos-chat sds-reliability-fixes-a74ad35).
-components = { git = "https://github.com/seugu/logos-chat", rev = "05276814577732b06a0e0fc9c5234a77667aae6f" }
-crypto = { git = "https://github.com/seugu/logos-chat", rev = "05276814577732b06a0e0fc9c5234a77667aae6f" }
-libchat = { git = "https://github.com/seugu/logos-chat", rev = "05276814577732b06a0e0fc9c5234a77667aae6f" }
+# logos-chat a74ad35 with fetch on sync alone (seugu/logos-chat fetch-on-sync-only-a74ad35).
+components = { git = "https://github.com/seugu/logos-chat", rev = "4c31af94c9d63d89e1bcc1c712351a9a0f11e3df" }
+crypto = { git = "https://github.com/seugu/logos-chat", rev = "4c31af94c9d63d89e1bcc1c712351a9a0f11e3df" }
+libchat = { git = "https://github.com/seugu/logos-chat", rev = "4c31af94c9d63d89e1bcc1c712351a9a0f11e3df" }
 
 # Spelled as logos-chat spells them: cargo tells git sources apart by their URL and rev as written,
 # and a second spelling would link a second de-mls whose types are not libchat's.
